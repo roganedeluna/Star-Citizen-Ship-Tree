@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#08131e">
+  <meta name="referrer" content="no-referrer">
+  <title>Ship Tree · Star Citizen</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="mark.svg">
+  <script defer src="catalog.js"></script>
+  <script defer src="media.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+<header>
+  <button id="menu" title="Toggle catalogue" aria-label="Toggle catalogue" data-icon="menu"></button>
+  <div class="brand"><img src="mark.svg" alt=""><div><small>STAR CITIZEN</small>SHIP TREE</div></div>
+  <nav aria-label="Group ships by">
+    <button id="maker" data-icon="tree">Manufacturer</button>
+    <button id="role" data-icon="target">Role</button>
+  </nav>
+  <div class="search">
+    <span data-icon="search"></span>
+    <input id="query" type="search" autocomplete="off" aria-label="Search all ships" placeholder="Search all ships…">
+    <kbd>/</kbd>
+    <div id="results" hidden></div>
+  </div>
+  <button id="saved" data-icon="star" title="Saved ships" aria-label="Saved ships">Saved</button>
+  <button id="about" data-icon="info" title="About this catalogue" aria-label="About this catalogue"></button>
+</header>
+<div class="workspace">
+  <aside>
+    <div class="sidehead"><span id="sideTitle"></span><small id="total"></small></div>
+    <div id="list"></div>
+    <div class="source"><i></i><span id="version"></span><button id="sources">Sources</button></div>
+  </aside>
+  <main>
+    <div id="stars"></div>
+    <div class="toolbar">
+      <div class="heading"><h1></h1><span id="count"></span></div>
+      <div class="filters">
+        <button id="clear" title="Clear filters" data-icon="reset" aria-label="Clear filters" hidden></button>
+        <label data-icon="layers"><select id="size" aria-label="Size"></select></label>
+        <label data-icon="type"><select id="type" aria-label="Ship type"></select></label>
+        <label data-icon="sliders"><select id="status" aria-label="Availability"></select></label>
+      </div>
+    </div>
+    <div id="viewport" aria-label="Ship tree. Drag to pan, scroll to zoom.">
+      <div id="tree"></div>
+      <div id="empty" hidden><h2></h2><p></p><button id="reset">Clear filters</button></div>
+    </div>
+    <footer>
+      <div id="legend"></div>
+      <div class="guide"><span data-icon="move">Drag to pan</span><span data-icon="mouse">Scroll to zoom</span></div>
+      <button id="map" aria-label="Overview map. Click to recenter." title="Click to recenter the tree" hidden><svg id="diagram" aria-hidden="true"></svg></button>
+      <div class="zoom">
+        <button id="less" data-icon="minus" aria-label="Zoom out" title="Zoom out"></button>
+        <button id="scale" title="Actual size">100%</button>
+        <button id="more" data-icon="plus" aria-label="Zoom in" title="Zoom in"></button>
+        <button id="fit" data-icon="fit" aria-label="Fit tree" title="Fit tree (F)"></button>
+      </div>
+    </footer>
+  </main>
+</div>
+<div id="tip" role="tooltip" hidden></div>
+<dialog id="detail" aria-label="Ship details"></dialog>
+<dialog id="help" aria-label="Catalogue information"></dialog>
+</body>
+</html>
