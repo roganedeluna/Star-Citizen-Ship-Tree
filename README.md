@@ -1,10 +1,12 @@
 # Star Citizen Ship Tree
 
+**[Open the interactive ship tree](https://roganedeluna.github.io/Star-Citizen-Ship-Tree/)** in your browser. No download or account required.
+
 Explore 262 Star Citizen ships and vehicles by manufacturer, role, size and type. Select a model to see its stock equipment, specifications, in-game purchase locations and USD pledge price.
 
 This is a free, unofficial, open-source fan project. It is independent of Cloud Imperium Games and Roberts Space Industries.
 
-## Get started
+## Run locally
 
 1. [Download the project ZIP](https://github.com/roganedeluna/Star-Citizen-Ship-Tree/archive/refs/heads/main.zip) or clone this repository.
 2. Extract the entire folder and open **index.html** in Chrome or Edge. No server, account, API key or game installation is required.
